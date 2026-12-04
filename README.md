@@ -1,4 +1,4 @@
-# Pabulib Analyzer & gamma-BOS
+# Pabulib Analyzer & $\gamma$-BOS
 
 This repository contains the code for running experiments on Participatory  instances and analyzing the results. 
 
