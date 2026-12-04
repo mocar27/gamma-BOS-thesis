@@ -1,0 +1,50 @@
+{
+  "rules": [
+    "utilitarian",
+    "mes",
+    "gbos:0",
+    "gbos:0.5",
+    "gbos:1",
+    "gbos:1.5",
+    "gbos:2",
+    "gbos:3",
+    "gbos:5",
+    "gbos:10"
+  ],
+  "metrics": [
+    "cost_sat_rel",
+    "score_sat_rel",
+    "ejr_plus_up_to_one",
+    "ejr_plus_up_to_one_any",
+    "exclusion_ratio",
+    "budget_spent",
+    "exhaustive",
+    "max_project_share",
+    "overspending_rel",
+    "same_as_bos",
+    "contains_mes"
+  ],
+  "instances": 2210,
+  "failed": [],
+  "argv": [
+    "--vote-types",
+    "approval",
+    "choose-1",
+    "cumulative",
+    "ordinal",
+    "--metrics",
+    "cost_sat_rel",
+    "score_sat_rel",
+    "ejr_plus_up_to_one",
+    "ejr_plus_up_to_one_any",
+    "exclusion_ratio",
+    "budget_spent",
+    "exhaustive",
+    "max_project_share",
+    "overspending_rel",
+    "same_as_bos",
+    "contains_mes",
+    "--out",
+    "results/full_tradeoff"
+  ]
+}
