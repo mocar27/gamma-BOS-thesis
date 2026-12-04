@@ -1,4 +1,4 @@
-# Gamma-BOS implementation 
+# $\gamma$-BOS implementation 
 
 Directory created for the sake of my (Konrad Mocarski's) Master's Thesis -- Equal Shares with $\gamma$-Bounded Overspending.
 Experiments/Plots/etc. ran across all available instances on https://pabulib.org site.
@@ -64,7 +64,7 @@ By adjustable metrics of the experiments:
   - ejr_plus_up_to_one_any -- 1, if on the instance is at least one such violation; average is the percentage of instances with violations
   - budget_spent -- cost of outcome set divided by the initial budget
   - exhaustive -- 1, if none of the remaining projects fit within the remaining budget
-  - overspending_rel --  total overspending of voters, divided by initial budget (only for gamma-BOS)
+  - overspending_rel --  total overspending of voters, divided by initial budget (only for $\gamma$-BOS)
   - same_as_bos -- 1, if the outcome is identical as in BOS Equal Shares
   - same_as_mes -- 1, if the outcome is identical as in MES 
   - contains_mes -- 1, if the outcome contains the whole MES outcome
